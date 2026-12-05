@@ -9,7 +9,7 @@
     <ul><li>Tutorials</li></ul>
   <li>Authors and contributors</li>
     <ul><li>How to contribute</li></ul>
-  <li><a href=LICENSE">License</a></li>
+  <li><a href="LICENSE">License</a></li>
   <li>References</li>
 </ul>
 
