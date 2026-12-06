@@ -1,5 +1,5 @@
-<p align="center"><img width="100%" src="docs/images/logo-and-banner.png" alt="logo" /></p>
-<p><strong>glacshad</strong> is an open-source numerical model designed to quantify the influence of topographic shading on glacier surface mass balance. This was created as part of my undergraduate dissertation supervised by Dr Alex Bradley at King's College London. 
+<p align="center"><img width="100%" src="docs/images/logo-and-banner.png" alt="logo-and-banner" /></p>
+<p><strong>glacshad</strong> is an open-source numerical model designed to quantify the influence of topographic shading on glacier surface mass balance. This was created as part of my undergraduate dissertation at King's College London, supervised by Dr Alex Bradley.
 
 <h2>Table of Contents</h2>
 <ul>
@@ -14,11 +14,22 @@
 </ul>
 
 <h2>About</h2>
-<p>Topographic shading is often <strong>overshadowed</strong> <i>(excuse the pun!)</i> in glacier models. Our goal is to better understand how topography influences glaciers by tracing its influence on solar irradiance, potential surface melt, and surface mass balance. This model is heavily inspired by the work of Olson and Rupper (2019), who applied Corripio's (2003) shading algorithm to examine only the effects of topography shading on solar irradiance. We take this a step further by incorporating Hock's (1999) modified temperature-index term to quantify how these effects propagate into potential surface melt and surface mass balance.</p>
+<p>Topography shading is often overshadowed in glacier models - excuse the pun! <strong>glacshad</strong> changes that by tracing its influence on solar irradiance, potential surface melt, and surface mass balance. Note that our workflow is heavily inspired by the work of Olson and Rupper (2019), who were the first to examine the effects of topographic shading on solar irradiance. Our model builds on that foundation by incorporating Hock's (1999) modified temperature-index term to quantify how these effects propagate into potential surface melt and surface mass balance.</p>
+<p><strong>Key Features (v1.0)</strong><img src="docs/images/logo.png" width="25" align="absmiddle" /></p>
+<ul> 
+<li>Input any glacier shapefile from the Randolph Glacier Inventory (RGI v7.0) to quantify the influence of topographic shading.</li>
+<li>Choose whether to compute solar irradiance alone or run the full pipeline!</li>
+</ul>
+
+<h2>Requirements and installation</h2>
+<h2>Documentation</h2>
+<h2>Authors and contributors</h2>
+
+
+
 
 <h2>References</h2>
 <ul>
-<li>Corripio, J.G., 2003. Vectorial algebra algorithms for calculating terrain parameters from DEMs and solar radiation modelling in mountainous terrain. International Journal of Geographical Information Science, 17(1), pp.1-23.</li>
 <li>Olson, M. and Rupper, S., 2019. Impacts of topographic shading on direct solar radiation for valley glaciers in complex topography. The Cryosphere, 13(1), pp.29-40.</li>
 </ul>
 
